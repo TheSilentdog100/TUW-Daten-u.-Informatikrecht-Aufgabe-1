@@ -13,7 +13,7 @@ Nachfolgende Informatik sind fiktionale und entsprechend nicht der Realität
 
 **Unternehmensname:** Steineck Games
 **Rechtsform:** GmbH
-**Standort:** Kärtner Straße 12, 1010 Wien
+**Standort:** Max Musterfraustraße 12, Tür 7, 1010 Wien
 **Anzahl der Mitarbeiter:** 10
 
 ## Geschäftsmodell

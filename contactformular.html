@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontaktformular: Steineck Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="contact.html">Kontakt</a></li>
+                <li><a href="license.html">Lizenzvereinbarung</a></li>
+                <li style="border-style: none;"><a href="products.html">Produkte</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1>Kontaktformular</h1>
+
+        <form action="/wirdHoffentlichWirklichBearbeitet" method="post">
+
+            <div>
+                <label for="Vorname">Vorname (Pflichtfeld):</label>
+                <input type="text" id="Vorname" placeholder="Max "required>
+            </div>
+
+            <div>
+                <label for="Nachname">Nachname (Pflichtfeld):</label>
+                <input type="text" id="Nachname" placeholder="Mustermann" required>
+            </div>
+            
+            <div>
+                <label for="Email">Email (Pflichtfeld):</label>
+                <input type="email" id="Email" placeholder="m.mustermann@xyz.com" required>
+            </div>
+
+            <div>
+                <label for="Telefonnummer">Telefonnummer:</label>
+                <input type="tel" id="Telefonnummer" placeholder="+43 123 456 78">
+            </div>
+
+            <div>
+                <label for="anliegen">Art der Anfrage (Pflichtfeld):</label>
+                <select id="anliegen" name="anliegen" required>
+                    <option value="">Bitte auswählen</option>
+                    <option value="allgemein">Allgemeine Anfrage</option>
+                    <option value="datenschutz">Datenschutzanfrage (z. B. Auskunft, Löschung, Berichtigung)</option>
+                </select>
+            </div>
+
+            <div>
+                <label for="nachricht">Ihr Anliegen (Pflichtfeld): </label>
+                <div>
+                    <textarea id="nachricht" name="nachricht" rows="6" required></textarea>
+                </div>
+            </div>
+
+            <button type="submit">Formular abschicken</button>
+            </form>
+
+
+    </main>
+
+    <footer>
+    <a href="impressum.html">Impressum</a>
+    </footer>
+    
+</body>
+
+</html>
