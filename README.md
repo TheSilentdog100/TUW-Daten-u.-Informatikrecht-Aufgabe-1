@@ -1,5 +1,8 @@
 # Programmierbeispiel – Vorbereitung
 
+Hierbei handelt es sich um eine Aufgabe für den Kurs Daten und Informatik Recht für die Technische Universität Wien.
+Nachfolgende Informatik sind fiktionale und entsprechend nicht der Realität
+
 ## Beschreibung des Produkts
 
 **Definition des Softwareprodukts:**  Singleplayer Videospiel, keine Online Funktionalität. <br>
