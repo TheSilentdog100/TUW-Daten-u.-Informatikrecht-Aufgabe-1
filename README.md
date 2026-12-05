@@ -1,0 +1,1 @@
+# TUW-Daten-u.-Informatikrecht-Aufgabe-1
