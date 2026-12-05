@@ -1,1 +1,19 @@
-# TUW-Daten-u.-Informatikrecht-Aufgabe-1
+# Programmierbeispiel – Vorbereitung
+
+## Beschreibung des Produkts
+
+**Definition des Softwareprodukts:**  Singleplayer Videospiel, keine Online Funktionalität. <br>
+**Funktion der Anwendung:**  Entertainment<br>
+**Zielgruppe:** Ab 12 Jahren aufwärts (PEGI 12). Für Datenverarbeitung Zustimmung der Eltern notwendig (beim Registrieren evt. Zu beachten)
+
+## Beschreibung des Unternehmens
+
+**Unternehmensname:** Steineck Games
+**Rechtsform:** GmbH
+**Standort:** Kärtner Straße 12, 1010 Wien
+**Anzahl der Mitarbeiter:** 10
+
+## Geschäftsmodell
+
+**Geschäftsmodell:** Einmalkauf ohne Mikro Transaktionen im Spiel.
+Der Kunde kauft nicht das Spiel, sondern bekommt beim Kauf nur ein Nutzungsrecht (Lizenz). Ca. wie bei Sonys Playstation
