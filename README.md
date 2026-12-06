@@ -13,10 +13,17 @@ Nachfolgende Informatik sind fiktionale und entsprechend nicht der Realität
 
 **Unternehmensname:** Steineck Games
 **Rechtsform:** GmbH
-**Standort:** Max Musterfraustraße 12, Tür 7, 1010 Wien
+**Standort:** Max Musterfraustraße 1, 1010 Wien
 **Anzahl der Mitarbeiter:** 10
 
 ## Geschäftsmodell
 
 **Geschäftsmodell:** Einmalkauf ohne Mikro Transaktionen im Spiel.
 Der Kunde kauft nicht das Spiel, sondern bekommt beim Kauf nur ein Nutzungsrecht (Lizenz). Ca. wie bei Sonys Playstation
+
+## Anmerkung zur Aufgabe
+
+Die DSGVO wurde über eine Website der WKOE erstellt.
+https://beratung.wko.at/dsgvo-dse-generator/
+
+
