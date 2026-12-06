@@ -14,8 +14,7 @@ Nachfolgende Informatik sind fiktionale und entsprechend nicht der Realität
 **Unternehmensname:** Steineck Games <br>
 **Rechtsform:** GmbH <br>
 **Standort:** Max Musterfraustraße 1, 1010 Wien <br>
-**Anzahl der Mitarbeiter:** 10 <br>
-**Gegründet:** 2015
+**Anzahl der Mitarbeiter:** 10
 
 ## Geschäftsmodell
 
@@ -38,26 +37,15 @@ https://beratung.wko.at/dsgvo-dse-generator/
 **Quelle:** https://opengameart.org/content/happy-banana
 **Lizenz:** CC0 1.0 Universal
 **Änderung:** Anzeigegröße per CSS angepasst; Originaldatei unverändert
-<br>
 
-**Bildmarke** (`resources/bildmarke.svg`): Eigenentwurf, keine fremden Vorlagen <br>
-**Klangmarke** (`resources/klangmarke.wav`): Eigenproduktion, per Skript synthetisch erzeugt (Rechteckwellen + gefiltertes Rauschen), keine Samples
+**Controller-Grafik:** "Old Joystick Controller" von Fupi
+**Quelle:** https://opengameart.org/content/old-joystick-controller
+**Lizenz:** CC0 1.0 Universal
+**Änderung:** Wurde in das Firmen Logo eingebaut
 
-## Marken (Aufgabe 3)
+Das Logo wurde dann auf Photopea erstellt.
 
-Erklärt auf der Seite `about.html`.
-
-| Markenform | Darstellung | Nizza-Klassen |
-|---|---|---|
-| Wortmarke | STEINECK GAMES | 9, 41 |
-| Bildmarke | Pixel-Stein mit heller Ecke (`resources/bildmarke.svg`) | 9, 41 |
-| Klangmarke | 2 Steinklopfer + 8-Bit-Tonfolge E–G–H–E (`resources/klangmarke.wav`) | 9, 41 |
-
-Begriffe exakt aus EUIPO TMclass übernommen:
-
-- **Klasse 9:** Herunterladbare Computerspielsoftware; Aufgezeichnete Computerspielsoftware
-- **Klasse 41:** Zurverfügungstellen von Informationen in Bezug auf Unterhaltung über das Internet (News/Patchnotes)
-- **Nicht beansprucht:** 42 (keine Auftragsentwicklung für Dritte), 35 (Verkauf eigener Waren ist kein Einzelhandel), 25/28 (kein Merchandise). Grund: Nichtbenutzung führt nach 5 Jahren zum Verfall.
-
-**Recherche (06.12.2026, TMview, Suche „Steineck“, 46 Treffer):** keine Marke „Steineck“ / „Steineck Games“. Ähnliche Zeichen: STEINECKER (Krones AG; Kl. 7, 9, 11, 37), Steinecke (Bäckerei; v. a. Kl. 30, 43), Bausteinecke (Kl. 28, 35). Andere Branchen, anderer Gesamteindruck, daher keine Verwechslungsgefahr. Firmenname wird seit 2015 genutzt.
-
+Der Jingle für die Klangmarke wurde mittels Garage Band erstellt.
+Eine Google Suche ergab, dass ich natürlich nicht CC BY 4.0 Lizensierte Musikstück als meine eigene Marke verwenden darf.
+Daher müsste selbständig ein Werk gemacht werden oder die entsp. Rechte an einem erworben werden.
+Ich war mir unsicher ob ein Anmk. an sich ausreichen würde daher habe ich selbst kurz einen gemacht.
