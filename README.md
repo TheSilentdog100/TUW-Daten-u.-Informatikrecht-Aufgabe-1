@@ -49,13 +49,15 @@ Erklärt auf der Seite `about.html`.
 
 | Markenform | Darstellung | Nizza-Klassen |
 |---|---|---|
-| Wortmarke | STEINECK GAMES | 9, 41, 42 |
-| Bildmarke | Pixel-Stein mit heller Ecke (`resources/bildmarke.svg`) | 9, 41, 42 |
-| Klangmarke | 2 Steinklopfer + 8-Bit-Tonfolge E–G–H–E (`resources/klangmarke.wav`) | 9, 41, 42 |
+| Wortmarke | STEINECK GAMES | 9, 41 |
+| Bildmarke | Pixel-Stein mit heller Ecke (`resources/bildmarke.svg`) | 9, 41 |
+| Klangmarke | 2 Steinklopfer + 8-Bit-Tonfolge E–G–H–E (`resources/klangmarke.wav`) | 9, 41 |
 
-- **Klasse 9:** herunterladbare / aufgezeichnete Computerspielsoftware
-- **Klasse 41:** Unterhaltungsdienstleistungen; Bereitstellung von Informationen über Unterhaltung
-- **Klasse 42:** Design und Entwicklung von Computerspielsoftware
+Begriffe exakt aus EUIPO TMclass übernommen:
+
+- **Klasse 9:** Herunterladbare Computerspielsoftware; Aufgezeichnete Computerspielsoftware
+- **Klasse 41:** Zurverfügungstellen von Informationen in Bezug auf Unterhaltung über das Internet (News/Patchnotes)
+- **Nicht beansprucht:** 42 (keine Auftragsentwicklung für Dritte), 35 (Verkauf eigener Waren ist kein Einzelhandel), 25/28 (kein Merchandise). Grund: Nichtbenutzung führt nach 5 Jahren zum Verfall.
 
 **Recherche (06.12.2026, TMview, Suche „Steineck“, 46 Treffer):** keine Marke „Steineck“ / „Steineck Games“. Ähnliche Zeichen: STEINECKER (Krones AG; Kl. 7, 9, 11, 37), Steinecke (Bäckerei; v. a. Kl. 30, 43), Bausteinecke (Kl. 28, 35). Andere Branchen, anderer Gesamteindruck, daher keine Verwechslungsgefahr. Firmenname wird seit 2015 genutzt.
 
