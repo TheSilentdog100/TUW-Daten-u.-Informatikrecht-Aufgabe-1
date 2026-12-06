@@ -47,7 +47,7 @@ body main {
     background-color: var(--surface);
     border-bottom: 2px dotted var(--border);
     border-radius: 1em;
-    padding: 1% 2%;
+    padding: 2% 5%;
 }
 
 body main h1 {
