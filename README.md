@@ -14,7 +14,8 @@ Nachfolgende Informatik sind fiktionale und entsprechend nicht der Realität
 **Unternehmensname:** Steineck Games <br>
 **Rechtsform:** GmbH <br>
 **Standort:** Max Musterfraustraße 1, 1010 Wien <br>
-**Anzahl der Mitarbeiter:** 10
+**Anzahl der Mitarbeiter:** 10 <br>
+**Gegründet:** 2015
 
 ## Geschäftsmodell
 
@@ -37,5 +38,24 @@ https://beratung.wko.at/dsgvo-dse-generator/
 **Quelle:** https://opengameart.org/content/happy-banana
 **Lizenz:** CC0 1.0 Universal
 **Änderung:** Anzeigegröße per CSS angepasst; Originaldatei unverändert
+<br>
 
+**Bildmarke** (`resources/bildmarke.svg`): Eigenentwurf, keine fremden Vorlagen <br>
+**Klangmarke** (`resources/klangmarke.wav`): Eigenproduktion, per Skript synthetisch erzeugt (Rechteckwellen + gefiltertes Rauschen), keine Samples
+
+## Marken (Aufgabe 3)
+
+Erklärt auf der Seite `about.html`.
+
+| Markenform | Darstellung | Nizza-Klassen |
+|---|---|---|
+| Wortmarke | STEINECK GAMES | 9, 41, 42 |
+| Bildmarke | Pixel-Stein mit heller Ecke (`resources/bildmarke.svg`) | 9, 41, 42 |
+| Klangmarke | 2 Steinklopfer + 8-Bit-Tonfolge E–G–H–E (`resources/klangmarke.wav`) | 9, 41, 42 |
+
+- **Klasse 9:** herunterladbare / aufgezeichnete Computerspielsoftware
+- **Klasse 41:** Unterhaltungsdienstleistungen; Bereitstellung von Informationen über Unterhaltung
+- **Klasse 42:** Design und Entwicklung von Computerspielsoftware
+
+**Recherche (06.12.2026, TMview, Suche „Steineck“, 46 Treffer):** keine Marke „Steineck“ / „Steineck Games“. Ähnliche Zeichen: STEINECKER (Krones AG; Kl. 7, 9, 11, 37), Steinecke (Bäckerei; v. a. Kl. 30, 43), Bausteinecke (Kl. 28, 35). Andere Branchen, anderer Gesamteindruck, daher keine Verwechslungsgefahr. Firmenname wird seit 2015 genutzt.
 

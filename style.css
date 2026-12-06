@@ -134,3 +134,74 @@ body footer a:hover {
     height: 160px;
     object-fit: contain;
 }
+
+.container_item {
+    background-color: var(--second-bg);
+    border-radius: 1em;
+    padding: 1% 2%;
+    margin-bottom: 2%;
+}
+
+.marken-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2%;
+}
+
+.marke {
+    border: 1px solid var(--border);
+    border-radius: 1em;
+    padding: 1rem 1.25rem;
+}
+
+.marke h3 {
+    margin-top: 0;
+}
+
+.wortmarke {
+    font-size: 1.8rem;
+    font-weight: bold;
+    letter-spacing: 0.08em;
+    color: var(--primary);
+    margin: 0.5rem 0 1rem;
+}
+
+.bildmarke {
+    display: block;
+    width: 160px;
+    height: 160px;
+}
+
+.marke audio {
+    width: 100%;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1em 0;
+    background-color: var(--surface);
+}
+
+caption {
+    text-align: left;
+    font-weight: bold;
+    padding-bottom: 0.5em;
+}
+
+th, td {
+    border: 1px solid var(--border);
+    padding: 0.5em 0.75em;
+    text-align: left;
+    vertical-align: top;
+}
+
+.pruefliste li {
+    margin-bottom: 0.75em;
+}
+
+em {
+    font-style: normal;
+    font-weight: bold;
+}
