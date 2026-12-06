@@ -1,5 +1,6 @@
 :root {
     --bg: #f5ede3;
+    --second-bg:#dfdddd;
     --surface: #ffffff;
     --text: #221c18;
     --text-muted: #5e554e;
@@ -91,6 +92,7 @@ body a:hover {
 
 
 body footer {
+    margin-top: 1%;
     display: flex;
     justify-content: center;
 }
@@ -99,9 +101,23 @@ body footer a {
     font-size: large;
     text-decoration: none;
     color: var(--text);
+    padding-left: 2em;
+    padding-right: 2em;
+
 }
 
 body footer a:hover {
     text-decoration: underline;
 }
 
+#container_item {
+    background-color: var(--second-bg);
+    border-radius: 1em;
+    padding: 1% 2%;
+    margin-bottom: 2%;
+}
+
+:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+}
