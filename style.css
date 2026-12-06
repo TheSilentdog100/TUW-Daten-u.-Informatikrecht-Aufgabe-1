@@ -121,3 +121,16 @@ body footer a:hover {
     outline: 3px solid var(--focus);
     outline-offset: 3px;
 }
+
+.patch-images {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.patch-images img {
+    width: 160px;
+    height: 160px;
+    object-fit: contain;
+}
